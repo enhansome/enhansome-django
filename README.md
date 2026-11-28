@@ -99,8 +99,8 @@ or buying <a rel="sponsored" href="https://django.threadless.com/">official merc
 
 ### Admin
 
-* [django-import-export](https://github.com/django-import-export/django-import-export) ⭐ 3,335 | 🐛 13 | 🌐 Python | 📅 2026-11-24 - Django application and library for importing and exporting data with admin integration.
-* [django-hijack](https://github.com/django-hijack/django-hijack) ⭐ 1,743 | 🐛 3 | 🌐 Python | 📅 2026-11-24 - Admins can log in and work on behalf of other users without having to know their credentials.
+* [django-import-export](https://github.com/django-import-export/django-import-export) ⭐ 3,336 | 🐛 13 | 🌐 Python | 📅 2026-11-24 - Django application and library for importing and exporting data with admin integration.
+* [django-hijack](https://github.com/django-hijack/django-hijack) ⭐ 1,743 | 🐛 3 | 🌐 Python | 📅 2026-11-28 - Admins can log in and work on behalf of other users without having to know their credentials.
 * [django-admin-sortable2](https://github.com/jrief/django-admin-sortable2) ⭐ 887 | 🐛 49 | 🌐 Python | 📅 2026-11-08 - Generic drag-and-drop ordering for objects in the Django admin interface.
 * [dj-control-room](https://github.com/django-control-room/dj-control-room) ⭐ 599 | 🐛 2 | 🌐 Python | 📅 2026-11-17 - Build a control plane with a suite of operational tools inside the Django admin (Redis, cache, Celery, URLs, and more).
 * [django-loginas](https://github.com/skorokithakis/django-loginas) ⭐ 373 | 🐛 7 | 🌐 Python | 📅 2026-01-06 - "Log in as user" for the Django admin.
@@ -109,13 +109,13 @@ or buying <a rel="sponsored" href="https://django.threadless.com/">official merc
 * [django-admin-collaborator](https://github.com/brktrlw/django-admin-collaborator) ⭐ 104 | 🐛 0 | 🌐 JavaScript | 📅 2026-05-12 - Add real-time user presence, edit locks, and chat to Django admin with Channels and Redis.
 * [django-admin-inline-paginator-plus](https://github.com/DmytroLitvinov/django-admin-inline-paginator-plus) ⭐ 70 | 🐛 3 | 🌐 Python | 📅 2026-05-16 - A simple way to paginate your inline in Django admin
 * [django-related-admin](https://github.com/PetrDlouhy/django-related-admin) ⭐ 70 | 🐛 3 | 🌐 Python | 📅 2025-05-16 - A helper library that allows you to write list\_displays across foreign key relationships.
-* [django-admin-mcp](https://github.com/7tg/django-admin-mcp) ⭐ 33 | 🐛 1 | 🌐 Python | 📅 2026-11-27 - Expose admin-registered models to MCP clients (AI assistants like Claude): CRUD, admin actions, and history through your ModelAdmin classes, capped by Django permissions.
+* [django-admin-mcp](https://github.com/7tg/django-admin-mcp) ⭐ 33 | 🐛 2 | 🌐 Python | 📅 2026-11-28 - Expose admin-registered models to MCP clients (AI assistants like Claude): CRUD, admin actions, and history through your ModelAdmin classes, capped by Django permissions.
 * [django-impersonate](https://pypi.org/project/django-impersonate/) - Allow superusers to “impersonate” other non-superuser accounts.
 
 ### Admin Themes
 
 * [django-grappelli](https://github.com/sehmaschine/django-grappelli) ⭐ 3,948 | 🐛 4 | 🌐 HTML | 📅 2026-10-28 - A jazzy skin for the admin.
-* [django-unfold](https://github.com/unfoldadmin/django-unfold) ⭐ 3,777 | 🐛 9 | 🌐 Python | 📅 2026-11-27 - Modern Django admin theme for seamless interface development.
+* [django-unfold](https://github.com/unfoldadmin/django-unfold) ⭐ 3,779 | 🐛 7 | 🌐 Python | 📅 2026-11-28 - Modern Django admin theme for seamless interface development.
 * [django-admin-interface](https://github.com/fabiocaccamo/django-admin-interface) ⭐ 2,049 | 🐛 21 | 🌐 Python | 📅 2026-11-26 - Customize Admin by the admin itself(color, header. title,logo) and  popup windows replaced by modals.
 * [django-jazzmin](https://github.com/farridav/django-jazzmin) ⭐ 1,887 | 🐛 178 | 🌐 HTML | 📅 2026-06-25 - Drop-in theme for django admin, that utilises AdminLTE 3 & Bootstrap 4 to make yo' admin look jazzy.
 * [django-baton](https://github.com/otto-torino/django-baton) ⭐ 999 | 🐛 1 | 🌐 Python | 📅 2026-11-27 - A cool, modern and responsive django admin application based on bootstrap 5.
@@ -128,19 +128,19 @@ or buying <a rel="sponsored" href="https://django.threadless.com/">official merc
 
 <!--lint disable double-link-->
 
-* [django-rest-framework](https://github.com/encode/django-rest-framework) ⭐ 30,273 | 🐛 58 | 🌐 Python | 📅 2026-11-26 - Web APIs for Django.
+* [django-rest-framework](https://github.com/encode/django-rest-framework) ⭐ 30,281 | 🐛 59 | 🌐 Python | 📅 2026-11-26 - Web APIs for Django.
 * [django-cors-headers](https://github.com/adamchainz/django-cors-headers) ⭐ 5,581 | 🐛 9 | 🌐 Python | 📅 2026-11-04 - If your back-end and front-end are on different servers, you need this.
-* [graphene-django](https://github.com/graphql-python/graphene-django) ⭐ 4,394 | 🐛 167 | 🌐 Python | 📅 2026-06-24 - GraphQL for Django.
+* [graphene-django](https://github.com/graphql-python/graphene-django) ⭐ 4,395 | 🐛 167 | 🌐 Python | 📅 2026-06-24 - GraphQL for Django.
 * [django-rest-framework-simplejwt](https://github.com/jazzband/djangorestframework-simplejwt) ⭐ 4,335 | 🐛 157 | 🌐 Python | 📅 2026-11-23 - JSON web tokens for DRF.
 * [django-tastypie](https://github.com/django-tastypie/django-tastypie) ⭐ 3,942 | 🐛 413 | 🌐 Python | 📅 2026-07-27 - Creating delicious APIs for Django apps since 2010.
 * [drf-yasg](https://github.com/axnsan12/drf-yasg) ⭐ 3,545 | 🐛 218 | 🌐 Python | 📅 2026-11-23 - Automated generation of real Swagger/OpenAPI 2.0 schemas from Django REST Framework code.
-* [drf-spectacular](https://github.com/tfranzel/drf-spectacular) ⭐ 2,873 | 🐛 234 | 🌐 Python | 📅 2026-10-23 - Sane and flexible OpenAPI 3 schema generation for Django REST framework.
+* [drf-spectacular](https://github.com/tfranzel/drf-spectacular) ⭐ 2,874 | 🐛 234 | 🌐 Python | 📅 2026-10-23 - Sane and flexible OpenAPI 3 schema generation for Django REST framework.
 * [djoser](https://github.com/sunscrapers/djoser) ⭐ 2,677 | 🐛 204 | 🌐 Python | 📅 2026-10-12 - REST implementation of Django auth.
 * [django-webpack-loader](https://github.com/django-webpack/django-webpack-loader) ⭐ 2,532 | 🐛 8 | 🌐 Python | 📅 2026-05-13 - Transparently use webpack with Django.
 * [dj-rest-auth](https://github.com/iMerica/dj-rest-auth) ⭐ 1,878 | 🐛 260 | 🌐 Python | 📅 2026-11-08 - Authentication for Django Rest Framework.
-* [django-modern-rest](https://github.com/wemake-services/django-modern-rest) ⭐ 1,567 | 🐛 38 | 🌐 Python | 📅 2026-11-27 - Modern REST with speed, types, async, `msgspec`, `pydantic` and other goodies!
+* [django-modern-rest](https://github.com/wemake-services/django-modern-rest) ⭐ 1,569 | 🐛 38 | 🌐 Python | 📅 2026-11-27 - Modern REST with speed, types, async, `msgspec`, `pydantic` and other goodies!
 * [django-rest-knox](https://github.com/django-commons/django-rest-knox) ⭐ 1,268 | 🐛 37 | 🌐 Python | 📅 2026-11-20 - Authentication Module for django-rest-auth.
-* [strawberry-django](https://github.com/strawberry-graphql/strawberry-django) ⭐ 504 | 🐛 93 | 🌐 Python | 📅 2026-11-23 - Django integration with Strawberry, a GraphQL library designed for modern development
+* [strawberry-django](https://github.com/strawberry-graphql/strawberry-django) ⭐ 505 | 🐛 91 | 🌐 Python | 📅 2026-11-28 - Django integration with Strawberry, a GraphQL library designed for modern development
 * [django-webhook](https://github.com/danihodovic/django-webhook) ⭐ 226 | 🐛 9 | 🌐 Python | 📅 2024-08-19 - A plug-and-play Django app for sending outgoing webhooks on model changes.
 * [djaq](https://github.com/paul-wolf/djaq) ⭐ 82 | 🐛 0 | 🌐 Python | 📅 2026-06-23 - An instant remote API to Django models with a powerful query language.
 * [graphene-django-filter](https://github.com/devind-team/graphene-django-filter) ⭐ 20 | 🐛 25 | 🌐 Python | 📅 2025-04-06 - Advanced filters implementing and/or/not operators in GraphQL for Django.
@@ -160,7 +160,7 @@ or buying <a rel="sponsored" href="https://django.threadless.com/">official merc
 ### Commands
 
 * [django-extensions](https://github.com/django-extensions/django-extensions/) ⭐ 6,806 | 🐛 230 | 🌐 Python | 📅 2026-08-31 - Custom management extensions, notably `runserver_plus` and `shell_plus`.
-* [django-dbbackup](https://github.com/Archmonger/django-dbbackup) ⭐ 1,113 | 🐛 6 | 🌐 Python | 📅 2026-11-24 - Management commands to help backup and restore your project database and media files.
+* [django-dbbackup](https://github.com/Archmonger/django-dbbackup) ⭐ 1,113 | 🐛 7 | 🌐 Python | 📅 2026-11-24 - Management commands to help backup and restore your project database and media files.
 * [django-click](https://github.com/django-commons/django-click) ⭐ 301 | 🐛 10 | 🌐 Python | 📅 2026-09-04 - Write Django management commands using the [click CLI library](https://click.palletsprojects.com).
 * [django-typer](https://github.com/django-commons/django-typer) ⭐ 277 | 🐛 7 | 🌐 Python | 📅 2026-11-22 - Write Django management commands using the [Typer CLI library](https://typer.tiangolo.com).
 * [django-migration-zero](https://github.com/ambient-innovation/django-migration-zero/) ⭐ 86 | 🐛 0 | 🌐 Python | 📅 2026-11-18 - Holistic implementation of "migration zero" pattern for Django covering local changes and in-production database adjustments.
@@ -189,7 +189,7 @@ or buying <a rel="sponsored" href="https://django.threadless.com/">official merc
 
 <!--lint disable double-link-->
 
-* [wagtail](https://github.com/wagtail/wagtail) ⭐ 20,787 | 🐛 1,016 | 🌐 Python | 📅 2026-11-27 - Popular Django content management system (CMS). See [awesome-wagtail](https://github.com/wagtail/awesome-wagtail) ⭐ 2,193 | 🐛 0 | 🌐 Python | 📅 2026-11-27 too.
+* [wagtail](https://github.com/wagtail/wagtail) ⭐ 20,675 | 🐛 1,018 | 🌐 Python | 📅 2026-11-27 - Popular Django content management system (CMS). See [awesome-wagtail](https://github.com/wagtail/awesome-wagtail) ⭐ 2,193 | 🐛 0 | 🌐 Python | 📅 2026-11-27 too.
 * [django-cms](https://github.com/django-cms/django-cms) ⭐ 10,684 | 🐛 17 | 🌐 Python | 📅 2026-11-27 - CMS for Django.
 * [mezzanine](https://github.com/stephenmcd/mezzanine) ⭐ 4,815 | 🐛 65 | 🌐 Python | 📅 2026-04-19 - CMS framework.
 * [feincms](https://github.com/feincms/feincms) ⭐ 1,159 | 🐛 0 | 🌐 Python | 📅 2026-11-23 - An extensible Django-based CMS.
@@ -207,8 +207,8 @@ or buying <a rel="sponsored" href="https://django.threadless.com/">official merc
 
 ### ECommerce
 
-* [saleor](https://github.com/saleor/saleor) ⭐ 23,614 | 🐛 319 | 🌐 Python | 📅 2026-11-27 - GraphQL-based Django E-Commerce Platform.
-* [django-oscar](https://github.com/django-oscar/django-oscar) ⭐ 6,638 | 🐛 162 | 🌐 Python | 📅 2026-10-28 - Domain-driven e-commerce for Django.
+* [saleor](https://github.com/saleor/saleor) ⭐ 23,617 | 🐛 319 | 🌐 Python | 📅 2026-11-27 - GraphQL-based Django E-Commerce Platform.
+* [django-oscar](https://github.com/django-oscar/django-oscar) ⭐ 6,639 | 🐛 162 | 🌐 Python | 📅 2026-10-28 - Domain-driven e-commerce for Django.
 
 ### Editors
 
@@ -227,7 +227,7 @@ or buying <a rel="sponsored" href="https://django.threadless.com/">official merc
 * [django-imagekit](https://github.com/matthewwithanm/django-imagekit) ⭐ 2,351 | 🐛 94 | 🌐 Python | 📅 2026-09-15 - Django app for processing images for thumbnail, black-and-white and sizes.
 * [sorl-thumbnail](https://github.com/mariocesar/sorl-thumbnail) ⭐ 1,796 | 🐛 7 | 🌐 Python | 📅 2026-11-23 - Thumbnails for Django.
 * [django-cleanup](https://github.com/un1t/django-cleanup) ⭐ 1,209 | 🐛 2 | 🌐 Python | 📅 2025-06-05 - Zero configuration file/image removal for local and remote files.
-* [django-pictures](https://github.com/codingjoe/django-pictures) ⭐ 285 | 🐛 1 | 🌐 Python | 📅 2026-11-27 - Responsive cross-browser image library using modern codes like AVIF & WebP.
+* [django-pictures](https://github.com/codingjoe/django-pictures) ⭐ 285 | 🐛 0 | 🌐 Python | 📅 2026-11-28 - Responsive cross-browser image library using modern codes like AVIF & WebP.
 
 ### Forms
 
@@ -247,11 +247,11 @@ or buying <a rel="sponsored" href="https://django.threadless.com/">official merc
 
 ### General
 
-* [Weblate](https://github.com/WeblateOrg/weblate) ⭐ 6,188 | 🐛 450 | 🌐 Python | 📅 2026-11-27 - Weblate is a copylefted libre software web-based continuous localization system, used by over 2500 libre projects and companies in more than 165 countries.
+* [Weblate](https://github.com/WeblateOrg/weblate) ⭐ 6,189 | 🐛 439 | 🌐 Python | 📅 2026-11-28 - Weblate is a copylefted libre software web-based continuous localization system, used by over 2500 libre projects and companies in more than 165 countries.
 * [django-filter](https://github.com/carltongibson/django-filter) ⭐ 4,690 | 🐛 95 | 🌐 Python | 📅 2026-10-03 - Powerful filters based on Django QuerySets.
 * [django-sql-explorer](https://github.com/explorerhq/sql-explorer) ⭐ 2,875 | 🐛 51 | 🌐 Python | 📅 2026-11-01 - Share data via SQL queries.
 * [django-tables2](https://github.com/jieter/django-tables2) ⭐ 2,006 | 🐛 108 | 🌐 Python | 📅 2026-10-27 - HTML tables with pagination/sorting.
-* [iommi](https://github.com/iommirocks/iommi) ⭐ 1,087 | 🐛 77 | 🌐 Python | 📅 2026-11-27 - Toolkit for development of CRUD applications without writing HTML or JavaScript.
+* [iommi](https://github.com/iommirocks/iommi) ⭐ 1,087 | 🐛 77 | 🌐 Python | 📅 2026-11-28 - Toolkit for development of CRUD applications without writing HTML or JavaScript.
 * [django-maintenance-mode](https://github.com/fabiocaccamo/django-maintenance-mode) ⭐ 528 | 🐛 1 | 🌐 Python | 📅 2026-11-26 - Shows a 503 error page when maintenance-mode is on.
 * [django-data-browser](https://github.com/tolomea/django-data-browser) ⭐ 379 | 🐛 9 | 🌐 Python | 📅 2026-11-15 - Interactive, user-friendly database explorer.
 * [django-freeze](https://github.com/fabiocaccamo/django-freeze) ⭐ 130 | 🐛 0 | 🌐 Python | 📅 2026-11-26 - Convert your dynamic django site to a static one with one line of code.
@@ -261,14 +261,14 @@ or buying <a rel="sponsored" href="https://django.threadless.com/">official merc
 ### Internationalisation (i18n)
 
 * [django-modeltranslations](https://github.com/deschler/django-modeltranslation) ⭐ 1,483 | 🐛 128 | 🌐 Python | 📅 2026-11-20 -  Translates Django models using a registration approach.
-* [django-rosetta](https://github.com/mbi/django-rosetta) ⭐ 1,157 | 🐛 55 | 🌐 Python | 📅 2026-11-14 - Rosetta provides a UI to read and write your project's gettext catalogs within the Django Admin.
-* [django-localflavor](https://github.com/django/django-localflavor) ⭐ 926 | 🐛 18 | 🌐 Python | 📅 2026-11-27 - A collection of functionality that is useful for particular countries or cultures. Previously a part of the Django core.
+* [django-rosetta](https://github.com/mbi/django-rosetta) ⭐ 1,156 | 🐛 55 | 🌐 Python | 📅 2026-11-14 - Rosetta provides a UI to read and write your project's gettext catalogs within the Django Admin.
+* [django-localflavor](https://github.com/django/django-localflavor) ⭐ 926 | 🐛 19 | 🌐 Python | 📅 2026-11-27 - A collection of functionality that is useful for particular countries or cultures. Previously a part of the Django core.
 * [django-modeltrans](https://github.com/zostera/django-modeltrans) ⭐ 80 | 🐛 24 | 🌐 Python | 📅 2026-11-10 - Translate Django model fields in a JSONField.
 
 ### Logging
 
 * [django-structlog](https://github.com/jrobichaud/django-structlog) ⭐ 531 | 🐛 0 | 🌐 Python | 📅 2026-11-23 - django-structlog is a structured logging integration for Django project using [structlog](https://www.structlog.org)
-* [django-guid](https://github.com/snok/django-guid) ⭐ 483 | 🐛 19 | 🌐 Python | 📅 2026-05-05 - Inject a GUID (Correlation-ID) into every log message in a Django request.
+* [django-guid](https://github.com/snok/django-guid) ⭐ 483 | 🐛 21 | 🌐 Python | 📅 2026-05-05 - Inject a GUID (Correlation-ID) into every log message in a Django request.
 * [DRF-API-Logger](https://github.com/vishalanandl177/DRF-API-Logger) ⭐ 343 | 🐛 4 | 🌐 Python | 📅 2026-08-25 - An API Logger for your Django Rest Framework project.
 
 ### Monitoring
@@ -293,7 +293,7 @@ or buying <a rel="sponsored" href="https://django.threadless.com/">official merc
 
 * [django-taggit](https://github.com/jazzband/django-taggit/) ⭐ 3,441 | 🐛 117 | 🌐 Python | 📅 2026-11-11 - Simple model tags.
 * [django-reversion](https://github.com/etianen/django-reversion) ⭐ 3,168 | 🐛 28 | 🌐 Python | 📅 2026-11-12 - Version control for model instances.
-* [django-mptt](https://github.com/django-mptt/django-mptt) ⭐ 2,966 | 🐛 0 | 🌐 Python | 📅 2026-11-21 - Modified Preorder Tree Traversal; working with trees of Model instances.
+* [django-mptt](https://github.com/django-mptt/django-mptt) ⭐ 2,967 | 🐛 0 | 🌐 Python | 📅 2026-11-21 - Modified Preorder Tree Traversal; working with trees of Model instances.
 * [django-simple-history](https://github.com/django-commons/django-simple-history) ⭐ 2,469 | 🐛 211 | 🌐 Python | 📅 2026-11-01 - Store model history and view/revert changes from the admin.
 * [django-polymorphic](https://github.com/django-commons/django-polymorphic) ⭐ 1,836 | 🐛 25 | 🌐 Python | 📅 2026-11-13 - Django-polymorphic simplifies using inherited models in Django projects.
 * [django-lifecycle](https://github.com/rsinger86/django-lifecycle) ⭐ 1,423 | 🐛 19 | 🌐 Python | 📅 2026-06-14 - Declarative model lifecycle hooks, an alternative to Signals.
@@ -303,8 +303,8 @@ or buying <a rel="sponsored" href="https://django.threadless.com/">official merc
 
 ### Performance
 
-* [py-spy](https://github.com/benfred/py-spy) ⭐ 15,670 | 🐛 232 | 🌐 Rust | 📅 2026-11-20 - Sampling profiler for Python programs.
-* [pyinstrument](https://github.com/joerick/pyinstrument) ⭐ 8,036 | 🐛 33 | 🌐 Python | 📅 2026-11-24 - Call stack profiler for Python, Django, Flask, FastAPI.
+* [py-spy](https://github.com/benfred/py-spy) ⭐ 15,672 | 🐛 232 | 🌐 Rust | 📅 2026-11-20 - Sampling profiler for Python programs.
+* [pyinstrument](https://github.com/joerick/pyinstrument) ⭐ 8,037 | 🐛 32 | 🌐 Python | 📅 2026-11-27 - Call stack profiler for Python, Django, Flask, FastAPI.
 * [django-silk](https://github.com/jazzband/django-silk) ⭐ 5,003 | 🐛 136 | 🌐 Python | 📅 2026-11-16 - Live profiling and inspection of HTTP requests and database queries.
 * [django-zeal](https://github.com/taobojlen/django-zeal) ⭐ 209 | 🐛 2 | 🌐 Python | 📅 2026-10-14 - Detect N+1 queries with user-friendly error messages
 * [django-perf-rec](https://cur.at/GHUO6cn?m=web) - Keep detailed records of the performance of your Django code.
@@ -313,7 +313,7 @@ or buying <a rel="sponsored" href="https://django.threadless.com/">official merc
 
 ### Permissions
 
-* [django-guardian](https://github.com/django-guardian/django-guardian) ⭐ 3,922 | 🐛 38 | 🌐 Python | 📅 2026-11-27 - Per object permissions in Django.
+* [django-guardian](https://github.com/django-guardian/django-guardian) ⭐ 3,922 | 🐛 39 | 🌐 Python | 📅 2026-11-27 - Per object permissions in Django.
 * [django-rules](https://github.com/dfunckt/django-rules) ⭐ 1,978 | 🐛 41 | 🌐 Python | 📅 2025-10-11 - A tiny but powerful app providing object-level permissions, built from the ground up for Django.
 
 ### Search
@@ -336,24 +336,24 @@ or buying <a rel="sponsored" href="https://django.threadless.com/">official merc
 ### Static Assets
 
 * [django-storages](https://github.com/jschneier/django-storages) ⭐ 2,957 | 🐛 196 | 🌐 Python | 📅 2026-08-02 - A single library to support multiple custom storage backends for Django.
-* [django-compressor](https://github.com/django-compressor/django-compressor/) ⭐ 2,869 | 🐛 122 | 🌐 Python | 📅 2026-11-24 - Compress JavaScript/CSS into a single cached file.
+* [django-compressor](https://github.com/django-compressor/django-compressor/) ⭐ 2,869 | 🐛 125 | 🌐 Python | 📅 2026-11-24 - Compress JavaScript/CSS into a single cached file.
 * [whitenoise](https://github.com/evansd/whitenoise) ⭐ 2,770 | 🐛 30 | 🌐 Python | 📅 2026-11-13 - Simplified static file serving for Python websites.
 * [easy-thumbnails](https://github.com/SmileyChris/easy-thumbnails) ⭐ 1,408 | 🐛 105 | 🌐 Python | 📅 2026-05-06 - Image thumbnails for Django.
 
 ### Task Queues
 
-* [celery](https://github.com/celery/celery) ⭐ 29,277 | 🐛 794 | 🌐 Python | 📅 2026-11-26 - Robust and broker-agnostic task queues for bigger, performance-focused projects.
+* [celery](https://github.com/celery/celery) ⭐ 29,281 | 🐛 776 | 🌐 Python | 📅 2026-11-28 - Robust and broker-agnostic task queues for bigger, performance-focused projects.
 * [flower](https://github.com/mher/flower) ⭐ 7,242 | 🐛 43 | 🌐 Python | 📅 2026-11-19 - Flower is a web-based tool for monitoring and administrating Celery clusters.
 * [huey](https://github.com/coleifer/huey) ⭐ 6,068 | 🐛 0 | 🌐 Python | 📅 2026-11-05 - A little task queue for Python, with Django support including the new `django.tasks` API.
 * [django-redis](https://github.com/jazzband/django-redis) ⭐ 3,088 | 🐛 98 | 🌐 Python | 📅 2026-11-23 - Full-featured Redis cache backend for Django.
-* [django-celery-beat](https://github.com/celery/django-celery-beat) ⭐ 1,955 | 🐛 154 | 🌐 Python | 📅 2026-11-27 - A periodic task scheduler with database configured by Django's Admin Panel.
-* [django-rq](https://github.com/rq/django-rq) ⭐ 1,951 | 🐛 112 | 🌐 Python | 📅 2026-11-22 - Integration for Redis Queue.
+* [django-celery-beat](https://github.com/celery/django-celery-beat) ⭐ 1,955 | 🐛 155 | 🌐 Python | 📅 2026-11-27 - A periodic task scheduler with database configured by Django's Admin Panel.
+* [django-rq](https://github.com/rq/django-rq) ⭐ 1,951 | 🐛 112 | 🌐 Python | 📅 2026-11-28 - Integration for Redis Queue.
 * [django-tasks](https://github.com/realOrangeOne/django-tasks) ⭐ 813 | 🐛 2 | 🌐 Python | 📅 2026-11-20 - A reference implementation and backport of background workers and tasks in Django, based on [DEP 14](https://www.djangoproject.com/weblog/2024/may/29/django-enhancement-proposal-14-background-workers/).
-* [django-celery-results](https://github.com/celery/django-celery-results) ⭐ 787 | 🐛 64 | 🌐 Python | 📅 2026-11-16 - Celery result backend with Django.
+* [django-celery-results](https://github.com/celery/django-celery-results) ⭐ 787 | 🐛 66 | 🌐 Python | 📅 2026-11-16 - Celery result backend with Django.
 * [django-q2](https://github.com/django-q2/django-q2) ⭐ 634 | 🐛 92 | 🌐 Python | 📅 2026-11-16 - A multiprocessing distributed task queue for Django.
 * [celery-exporter](https://github.com/danihodovic/celery-exporter) ⭐ 567 | 🐛 50 | 🌐 Python | 📅 2026-10-09 - Prometheus & Grafana monitoring of Celery tasks.
 * [django-dramatiq](https://github.com/Bogdanp/django_dramatiq) ⭐ 384 | 🐛 19 | 🌐 Python | 📅 2026-05-10 - Task processing library with a focus on simplicity, reliability, and performance.
-* [django-crontask](https://github.com/codingjoe/django-crontask) ⭐ 129 | 🐛 2 | 🌐 Python | 📅 2026-11-23 - Cron style scheduler for asynchronous tasks in Django.
+* [django-crontask](https://github.com/codingjoe/django-crontask) ⭐ 129 | 🐛 3 | 🌐 Python | 📅 2026-11-23 - Cron style scheduler for asynchronous tasks in Django.
 * [django-ox](https://github.com/oxpull/django-ox) ⭐ 101 | 🐛 2 | 🌐 Python | 📅 2026-11-24 - Database-backed worker for Django's Tasks framework, with transactional enqueue, retries, recurring tasks, and no broker to run.
 * [django-absurd](https://github.com/lincolnloop/django-absurd) ⭐ 55 | 🐛 12 | 🌐 Python | 📅 2026-11-26 - Django integration for Absurd, a Postgres-native durable workflow system.
 
@@ -369,8 +369,8 @@ or buying <a rel="sponsored" href="https://django.threadless.com/">official merc
 
 ### Testing
 
-* [django-debug-toolbar](https://github.com/django-commons/django-debug-toolbar/) ⭐ 8,376 | 🐛 69 | 🌐 Python | 📅 2026-11-23 - Configurable panels to debug requests/responses.
-* [factory-boy](https://github.com/FactoryBoy/factory_boy) ⭐ 3,810 | 🐛 218 | 🌐 Python | 📅 2026-01-01 - Test fixtures replacement.
+* [django-debug-toolbar](https://github.com/django-commons/django-debug-toolbar/) ⭐ 8,377 | 🐛 69 | 🌐 Python | 📅 2026-11-28 - Configurable panels to debug requests/responses.
+* [factory-boy](https://github.com/FactoryBoy/factory_boy) ⭐ 3,809 | 🐛 218 | 🌐 Python | 📅 2026-01-01 - Test fixtures replacement.
 * [pytest-django](https://github.com/pytest-dev/pytest-django) ⭐ 1,549 | 🐛 199 | 🌐 Python | 📅 2026-11-01 - Use pytest features in Django.
 * [django-waffle](https://github.com/django-waffle/django-waffle) ⭐ 1,267 | 🐛 67 | 🌐 Python | 📅 2026-11-16 - A feature flipper for Django.
 * [model-bakery](https://github.com/model-bakers/model_bakery) ⭐ 1,008 | 🐛 10 | 🌐 Python | 📅 2026-11-17 - Object factory for Django (rename of legacy Model Mommy project).
@@ -415,21 +415,21 @@ Standalone tools that help in developing Django projects.
 
 ### Static Analysis
 
-* [django-orm-lens](https://github.com/FROWNINGdev/django-orm-lens) ⭐ 114 | 🐛 28 | 🌐 Python | 📅 2026-11-27 - Model-level static analysis: ER diagrams, N+1 detection, schema drift, and blast radius in CI, without a database or Django boot.
+* [django-orm-lens](https://github.com/FROWNINGdev/django-orm-lens) ⭐ 114 | 🐛 13 | 🌐 Python | 📅 2026-11-28 - Model-level static analysis: ER diagrams, N+1 detection, schema drift, and blast radius in CI, without a database or Django boot.
 
 ## Python Packages
 
 *A short list of Python packages that work well with Django.*
 
-* [Ruff](https://github.com/astral-sh/ruff) ⭐ 51,563 | 🐛 2,327 | 🌐 Rust | 📅 2026-11-27 - An extremely fast Python linter and code formatter, written in Rust.
-* [black](https://github.com/psf/black) ⭐ 42,218 | 🐛 282 | 🌐 Python | 📅 2026-11-25 - Uncompromising Python code formatter.
-* [faker](https://github.com/joke2k/faker) ⭐ 19,506 | 🐛 69 | 🌐 Python | 📅 2026-11-20 - Faker is a Python package that generates fake data for you.
-* [pytest](https://github.com/pytest-dev/pytest/) ⭐ 14,773 | 🐛 953 | 🌐 Python | 📅 2026-11-27 - Testing framework.
-* [pillow](https://github.com/python-pillow/Pillow) ⭐ 14,024 | 🐛 101 | 🌐 Python | 📅 2026-11-27 - Python Imaging Library.
-* [python-socketio](https://github.com/miguelgrinberg/python-socketio) ⭐ 4,372 | 🐛 0 | 🌐 Python | 📅 2026-11-03 - Python implementation of the Socket.IO\_ realtime client and server. [(create Socket.io Django server instance)](https://python-socketio.readthedocs.io/en/latest/server.html?highlight=django#creating-a-server-instance)
-* [coveragepy](https://github.com/coveragepy/coveragepy) ⭐ 3,436 | 🐛 320 | 🌐 Python | 📅 2026-11-27 - Code coverage measurement.
+* [Ruff](https://github.com/astral-sh/ruff) ⭐ 51,471 | 🐛 2,333 | 🌐 Rust | 📅 2026-11-28 - An extremely fast Python linter and code formatter, written in Rust.
+* [black](https://github.com/psf/black) ⭐ 42,223 | 🐛 282 | 🌐 Python | 📅 2026-11-27 - Uncompromising Python code formatter.
+* [faker](https://github.com/joke2k/faker) ⭐ 19,507 | 🐛 69 | 🌐 Python | 📅 2026-11-20 - Faker is a Python package that generates fake data for you.
+* [pytest](https://github.com/pytest-dev/pytest/) ⭐ 14,785 | 🐛 956 | 🌐 Python | 📅 2026-11-28 - Testing framework.
+* [pillow](https://github.com/python-pillow/Pillow) ⭐ 14,027 | 🐛 101 | 🌐 Python | 📅 2026-11-28 - Python Imaging Library.
+* [python-socketio](https://github.com/miguelgrinberg/python-socketio) ⭐ 4,372 | 🐛 1 | 🌐 Python | 📅 2026-11-03 - Python implementation of the Socket.IO\_ realtime client and server. [(create Socket.io Django server instance)](https://python-socketio.readthedocs.io/en/latest/server.html?highlight=django#creating-a-server-instance)
+* [coveragepy](https://github.com/coveragepy/coveragepy) ⭐ 3,435 | 🐛 320 | 🌐 Python | 📅 2026-11-27 - Code coverage measurement.
 * [python-decouple](https://github.com/HBNetwork/python-decouple) ⭐ 3,034 | 🐛 27 | 🌐 Python | 📅 2024-11-28 - Strict separation of settings from code.
-* [sentry-python](https://github.com/getsentry/sentry-python) ⭐ 2,220 | 🐛 389 | 🌐 Python | 📅 2026-11-26 - Error reporting SDK.
+* [sentry-python](https://github.com/getsentry/sentry-python) ⭐ 2,220 | 🐛 393 | 🌐 Python | 📅 2026-11-26 - Error reporting SDK.
 * [python-slugify](https://github.com/un33k/python-slugify) ⭐ 1,631 | 🐛 0 | 🌐 Python | 📅 2026-11-16 - Returns unicode slugs.
 
 ## Resources
@@ -438,7 +438,7 @@ Standalone tools that help in developing Django projects.
 
 <!--lint ignore double-link-->
 
-* [Source Code](https://github.com/django/django/) ⭐ 91,905 | 🐛 525 | 🌐 Python | 📅 2026-11-27 - Hosted on GitHub.
+* [Source Code](https://github.com/django/django/) ⭐ 91,727 | 🐛 528 | 🌐 Python | 📅 2026-11-27 - Hosted on GitHub.
 * [Project Website](https://www.djangoproject.com/) - Official Django website.
 * [Documentation](https://docs.djangoproject.com/en/dev/) - Comprehensive documentation for all Django versions.
 * [Polls Tutorial](https://docs.djangoproject.com/en/dev/intro/tutorial01/) - Build a polls tutorial while learning Django internals.
@@ -586,11 +586,11 @@ For a complete listing of in-print books, check out [DjangoBook.com](https://dja
 
 ### Boilerplate
 
-* [cookiecutter-django](https://github.com/cookiecutter/cookiecutter-django/) ⭐ 13,636 | 🐛 101 | 🌐 Python | 📅 2026-11-27 - A full-bodied starter project, highly customizable.
+* [cookiecutter-django](https://github.com/cookiecutter/cookiecutter-django/) ⭐ 13,636 | 🐛 102 | 🌐 Python | 📅 2026-11-28 - A full-bodied starter project, highly customizable.
 * [djangox](https://github.com/wsvincent/lithium/) ⭐ 2,462 | 🐛 0 | 🌐 Python | 📅 2026-11-02 - Batteries included starter project for Pip, Pipenv, or Docker.
 * [wemake-django-template](https://github.com/wemake-services/wemake-django-template/) ⭐ 2,279 | 🐛 26 | 🌐 Python | 📅 2026-11-27 - Bleeding-edge Django template focused on code quality and security.
 * [django-react-boilerplate](https://github.com/vintasoftware/django-react-boilerplate) ⭐ 2,274 | 🐛 22 | 🌐 Python | 📅 2026-05-04 - A Django, React, Tailwind, Webpack project boilerplate
-* [django-base-site](https://github.com/epicserve/django-base-site/) ⭐ 450 | 🐛 3 | 🌐 Python | 📅 2026-11-27 - A Django site with many common third-party packages pre-installed.
+* [django-base-site](https://github.com/epicserve/django-base-site/) ⭐ 450 | 🐛 6 | 🌐 Python | 📅 2026-11-28 - A Django site with many common third-party packages pre-installed.
 * [Falco](https://github.com/falcopackages/falco-cli) ⭐ 391 | 🐛 7 | 🌐 Python | 📅 2026-06-15 - Enhance your Django developer experience: CLI and Guides for the Modern Django Developer.
 * [django-startproject](https://github.com/jefftriplett/django-startproject) ⭐ 283 | 🐛 3 | 🌐 Python | 📅 2026-11-01 - Django start project template with batteries.
 * [sidewinder](https://github.com/stribny/sidewinder/) ⭐ 234 | 🐛 5 | 🌐 Python | 📅 2025-09-04 - A Django starter kit that focuses on good defaults, developer experience, and deployment.
@@ -599,23 +599,23 @@ For a complete listing of in-print books, check out [DjangoBook.com](https://dja
 
 ### Open Source Projects
 
-* [PostHog](https://github.com/PostHog/posthog) ⭐ 41,198 | 🐛 4,502 | 🌐 Python | 📅 2026-11-27 - Open-source product analytics.
-* [Zulip](https://github.com/zulip/zulip/) ⭐ 26,316 | 🐛 2,067 | 🌐 Python | 📅 2026-11-27 - Open-source team chat.
-* [linkding](https://github.com/sissbruecker/linkding) ⭐ 11,473 | 🐛 272 | 🌐 Python | 📅 2026-11-13 - Self-hosted bookmark manager that is designed to be minimal, fast, and easy to set up using Docker.
-* [Healthchecks](https://github.com/healthchecks/healthchecks) ⭐ 10,561 | 🐛 58 | 🌐 Python | 📅 2026-11-23 - A Cron Monitoring Tool written in Python & Django.
-* [Flagsmith](https://github.com/Flagsmith/flagsmith) ⭐ 10,405 | 🐛 337 | 🌐 Python | 📅 2026-11-27 - Open-source Feature Flagging, Remote Config, and AB testing.
-* [Baserow](https://github.com/baserow/baserow) ⭐ 6,400 | 🐛 1,168 | 🌐 Python | 📅 2026-11-27 - Open source no-code database and Airtable alternative built with Django and Vue.js.
-* [pretix](https://github.com/pretix/pretix) ⭐ 2,581 | 🐛 175 | 🌐 Python | 📅 2026-11-27 - Ticket shop application for conferences, festivals, concerts, and other events.
+* [PostHog](https://github.com/PostHog/posthog) ⭐ 41,216 | 🐛 4,518 | 🌐 Python | 📅 2026-11-28 - Open-source product analytics.
+* [Zulip](https://github.com/zulip/zulip/) ⭐ 26,322 | 🐛 2,074 | 🌐 Python | 📅 2026-11-27 - Open-source team chat.
+* [linkding](https://github.com/sissbruecker/linkding) ⭐ 11,477 | 🐛 273 | 🌐 Python | 📅 2026-11-13 - Self-hosted bookmark manager that is designed to be minimal, fast, and easy to set up using Docker.
+* [Healthchecks](https://github.com/healthchecks/healthchecks) ⭐ 10,565 | 🐛 58 | 🌐 Python | 📅 2026-11-23 - A Cron Monitoring Tool written in Python & Django.
+* [Flagsmith](https://github.com/Flagsmith/flagsmith) ⭐ 10,507 | 🐛 360 | 🌐 Python | 📅 2026-11-28 - Open-source Feature Flagging, Remote Config, and AB testing.
+* [Baserow](https://github.com/baserow/baserow) ⭐ 6,399 | 🐛 1,168 | 🌐 Python | 📅 2026-11-28 - Open source no-code database and Airtable alternative built with Django and Vue.js.
+* [pretix](https://github.com/pretix/pretix) ⭐ 2,583 | 🐛 176 | 🌐 Python | 📅 2026-11-27 - Ticket shop application for conferences, festivals, concerts, and other events.
 * [Bootcamp: An enterprise social network](https://github.com/vitorfs/bootcamp) ⭐ 2,300 | 🐛 25 | 🌐 CSS | 📅 2023-10-01
 * [ioe](https://github.com/zhtyyx/ioe) ⭐ 1,653 | 🐛 1 | 🌐 HTML | 📅 2026-10-08 - Self-hosted retail store management with inventory, sales checkout, and member accounts.
-* [OpenContracts](https://github.com/Open-Source-Legal/OpenContracts) ⭐ 1,556 | 🐛 24 | 🌐 Python | 📅 2026-11-27 - Enterprise-grade document analytics platform that combines automated PDF parsing, vector embeddings, and LLM integration.
-* [Blog app with users and forms](https://github.com/wsvincent/djangoforbeginners/tree/master/ch7-blog-app-with-users/) ⭐ 1,385 | 🐛 3 | 🌐 Python | 📅 2026-10-13
-* [Newspaper app with custom user model, full user auth](https://github.com/wsvincent/djangoforbeginners/tree/master/ch15-comments) ⭐ 1,385 | 🐛 3 | 🌐 Python | 📅 2026-10-13
+* [OpenContracts](https://github.com/Open-Source-Legal/OpenContracts) ⭐ 1,559 | 🐛 25 | 🌐 Python | 📅 2026-11-28 - Enterprise-grade document analytics platform that combines automated PDF parsing, vector embeddings, and LLM integration.
+* [Blog app with users and forms](https://github.com/wsvincent/djangoforbeginners/tree/master/ch7-blog-app-with-users/) ⭐ 1,384 | 🐛 3 | 🌐 Python | 📅 2026-10-13
+* [Newspaper app with custom user model, full user auth](https://github.com/wsvincent/djangoforbeginners/tree/master/ch15-comments) ⭐ 1,384 | 🐛 3 | 🌐 Python | 📅 2026-10-13
 * [pretalx](https://github.com/pretalx/pretalx) ⭐ 961 | 🐛 55 | 🌐 Python | 📅 2026-11-25 - Conference planning tool for the call for papers, scheduling, and speaker management.
 * [Django CRM Admin](https://github.com/DjangoCRM/django-crm) ⭐ 656 | 🐛 6 | 🌐 Python | 📅 2026-11-26 - Open source Python CRM built entirely on Django Admin Site.
 * [django-job-portal](https://github.com/manjurulhoque/django-job-portal) ⭐ 623 | 🐛 6 | 🌐 Python | 📅 2026-11-06 - Job portal application using Django.
 * [venueless](https://github.com/venueless/venueless) ⭐ 226 | 🐛 48 | 🌐 Python | 📅 2026-11-25 - Platform for online and hybrid events with live streams, chat, and video rooms, from the pretix team.
-* [Revel](https://github.com/letsrevel/revel-backend) ⭐ 122 | 🐛 118 | 🌐 Python | 📅 2026-11-27 - Self-hostable event management and ticketing platform with organizations, questionnaire-based attendee screening, QR check-in, and Stripe payments.
+* [Revel](https://github.com/letsrevel/revel-backend) ⭐ 122 | 🐛 127 | 🌐 Python | 📅 2026-11-28 - Self-hostable event management and ticketing platform with organizations, questionnaire-based attendee screening, QR check-in, and Stripe payments.
 * [Image Sharing Blog](https://github.com/MeNsaaH/soMedia) ⭐ 105 | 🐛 6 | 🌐 Python | 📅 2024-08-04
 * [Behavior-Driven Development with Aloe](https://github.com/testdrivenio/django-aloe-bdd/) ⭐ 44 | 🐛 1 | 🌐 Python | 📅 2023-02-15
 * [Built with Django](https://builtwithdjango.com) - Curated list of awesome Django projects.
@@ -629,7 +629,7 @@ For a complete listing of in-print books, check out [DjangoBook.com](https://dja
 
 <!--lint disable double-link-->
 
-* [DRF Source Code](https://github.com/encode/django-rest-framework) ⭐ 30,273 | 🐛 58 | 🌐 Python | 📅 2026-11-26
+* [DRF Source Code](https://github.com/encode/django-rest-framework) ⭐ 30,281 | 🐛 59 | 🌐 Python | 📅 2026-11-26
 * [awesome-django-rest-framework](https://github.com/nioperas06/awesome-django-rest-framework) ⭐ 1,477 | 🐛 1 | 📅 2026-11-16
 * [Official Documentation](https://www.django-rest-framework.org/)
 
@@ -652,7 +652,7 @@ For a complete listing of in-print books, check out [DjangoBook.com](https://dja
 
 <!--lint disable double-link-->
 
-* [Wagtail Source Code](https://github.com/wagtail/wagtail/) ⭐ 20,787 | 🐛 1,016 | 🌐 Python | 📅 2026-11-27
+* [Wagtail Source Code](https://github.com/wagtail/wagtail/) ⭐ 20,675 | 🐛 1,018 | 🌐 Python | 📅 2026-11-27
 * [awesome-wagtail](https://github.com/wagtail/awesome-wagtail) ⭐ 2,193 | 🐛 0 | 🌐 Python | 📅 2026-11-27
 * [Official website](https://wagtail.org/)
 * [Developer documentation](https://docs.wagtail.org/en/stable/)
@@ -667,4 +667,4 @@ A convenient way to browse and search repositories from this list is available a
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-27._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
